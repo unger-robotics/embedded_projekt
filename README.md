@@ -14,6 +14,8 @@ Ein 10-Kanal Selection-Panel mit Hardware-Buttons, LED-Feedback und Web-Interfac
 | **Hardware**      | KiCad 8, CD4021/HC595 Schieberegister | `hardware/kicad/` |
 | **Dokumentation** | Markdown (SSOT), LaTeX                | `doc/`            |
 
+> **Firmware und Bridge gehören zusammen.** `firmware/` und `apps/bridge/` dieses Repositorys sprechen das binäre Protokoll aus [`apps/bridge/docs/PROTOCOL.md`](apps/bridge/docs/PROTOCOL.md) (COBS-Rahmen, CRC16, Protokollversion `VER_MAJOR` = 1) und werden nur gemeinsam aktualisiert. Das Panel im Repository [selection-panel](https://github.com/unger-robotics/selection-panel) (10 bis 100 Taster, Raspberry Pi 5) trägt denselben Namen, sendet aber Textzeilen wie `PRESS 001` und `LEDSET 001`. Firmware und Gegenstelle der beiden Projekte passen nicht zueinander.
+
 ## Projektstruktur
 
 ```

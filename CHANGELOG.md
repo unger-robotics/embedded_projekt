@@ -8,6 +8,7 @@ Versionierung folgt [Semantic Versioning](https://semver.org/lang/de/).
 ## [Unreleased]
 
 ### Hinzugefuegt
+- README: Hinweis, dass Firmware und Bridge zusammengehören und nicht zum gleichnamigen Panel im Repository `selection-panel` (Textprotokoll) passen
 - `CLAUDE.md` auf Root-Ebene fuer Claude Code Guidance
 - Verbesserte Projektstruktur-Dokumentation in `README.md`
 
