@@ -62,3 +62,6 @@ assets/video/*.mov
 assets/video/*.mp4
 assets/video/*.avi
 assets/video/*.mkv
+
+# Lokales Archiv (Stand Januar 2026), nicht versioniert
+/archiv_pi_2026-01-18/
