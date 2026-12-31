@@ -6,7 +6,7 @@ Hardwarespezifikation fuer das Seeed Studio XIAO ESP32-S3 Board.
 
 ## Board-Uebersicht
 
-![Seeed Studio XIAO ESP32-S3](Seeed%20Studio%20XIAO%20ESP32-S3.png)
+[Seeed Studio XIAO ESP32-S3 – Board und Pinbelegung](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/)
 
 ### Spezifikationen
 
