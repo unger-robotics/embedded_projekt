@@ -11,14 +11,14 @@ npm run dev
 
 ## Befehle
 
-| Befehl | Beschreibung |
-|--------|--------------|
-| `npm run dev` | Vite Dev-Server (Hot Reload) |
-| `npm run build` | Production Build → `dist/` |
-| `npm run lint` | ESLint prüfen |
-| `npm run format` | Prettier formatieren |
+| Befehl                 | Beschreibung                    |
+| ---------------------- | ------------------------------- |
+| `npm run dev`          | Vite Dev-Server (Hot Reload)    |
+| `npm run build`        | Production Build → `dist/`      |
+| `npm run lint`         | ESLint prüfen                   |
+| `npm run format`       | Prettier formatieren            |
 | `npm run format:check` | Prettier prüfen (ohne Änderung) |
-| `npm run typecheck` | TypeScript Typ-Prüfung |
+| `npm run typecheck`    | TypeScript Typ-Prüfung          |
 
 ## Projektstruktur
 
@@ -48,9 +48,9 @@ src/
 
 **UI-Host und WS-Host müssen zusammenpassen:**
 
-| UI läuft auf | WS-URL muss sein |
-|--------------|------------------|
-| `localhost:5173` (Dev) | `ws://localhost:8787/ws` |
+| UI läuft auf            | WS-URL muss sein           |
+| ----------------------- | -------------------------- |
+| `localhost:5173` (Dev)  | `ws://localhost:8787/ws`   |
 | `rover.local:8081` (Pi) | `ws://rover.local:8081/ws` |
 
 Die WS-URL wird in Settings gespeichert (localStorage).

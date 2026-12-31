@@ -40,6 +40,7 @@
 **Ursache:** Button-Anzahl kommt vom ESP32 via `hello`-Nachricht.
 
 **Lösung:**
+
 1. Logs-Seite öffnen
 2. Nach `hello` Event suchen → zeigt `btnCount`
 3. Falls falsch: Firmware-Konfiguration prüfen
@@ -67,6 +68,7 @@
    - Hilfreich für ACK-Timeouts und Protokoll-Fehler
 
 3. **Bridge-Logs prüfen**
+
    ```bash
    # Pi
    sudo journalctl -u embedded-bridge.service -f

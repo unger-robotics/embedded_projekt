@@ -1,0 +1,4 @@
+KiCad Libraries · CC BY-SA 4.0 with exception
+https://www.kicad.org/libraries/license/
+
+To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'.

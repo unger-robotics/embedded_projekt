@@ -401,7 +401,7 @@ def sanitize_math_for_mathjax(text: str) -> str:
 def create_mermaid_header(target_dir: Path) -> Path:
     """Erstellt Mermaid-Header im Zielverzeichnis."""
     content = r"""
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.min.js"></script>
 <script>
   document.addEventListener('DOMContentLoaded', function() {
     mermaid.initialize({
@@ -451,6 +451,7 @@ window.MathJax = {
   }
 };
 </script>
+<!-- MathJax 3.2.2, Apache-2.0, https://github.com/mathjax/MathJax/tree/3.2.2 -->
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
 """
     path = target_dir / "mathjax-header.html"

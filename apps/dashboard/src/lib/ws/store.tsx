@@ -143,8 +143,7 @@ function normalizeWsUrl(input?: string | null): string {
     try {
       const u = new URL(pick);
       const pageHost = window.location.hostname;
-      const pageIsLocal =
-        pageHost === "localhost" || pageHost === "127.0.0.1";
+      const pageIsLocal = pageHost === "localhost" || pageHost === "127.0.0.1";
       const urlIsLocal =
         u.hostname === "localhost" || u.hostname === "127.0.0.1";
 

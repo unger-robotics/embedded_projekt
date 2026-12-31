@@ -82,4 +82,6 @@ Auf dem Pi: `sudo systemctl restart embedded-bridge.service`
 
 ## Lizenz
 
-Siehe `LICENSE`.
+Eigener Code steht unter MIT. Eigene Texte, Bilder und Medien sind zusätzlich unter CC BY 4.0 nutzbar.
+
+[Lizenz](LICENSE) · [Nutzungsrechte](docs/nutzungsrechte.md) · [Drittlizenzen und KI-Mitwirkung](DRITTLIZENZEN.md)

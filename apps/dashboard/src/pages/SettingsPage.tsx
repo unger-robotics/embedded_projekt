@@ -10,8 +10,7 @@ function computeDefaultWsUrl(): string {
   const host = window.location.hostname;
   const port = window.location.port;
 
-  const isViteDev =
-    import.meta.env.DEV && (port === "5173" || port === "4173");
+  const isViteDev = import.meta.env.DEV && (port === "5173" || port === "4173");
 
   if (isViteDev) {
     const bridgePort =
@@ -93,9 +92,7 @@ export default function SettingsPage() {
             Beispiele:&nbsp;
             <code className="font-mono text-xs">ws://localhost:8787/ws</code>
             &nbsp;·&nbsp;
-            <code className="font-mono text-xs">
-              ws://rover.local:8081/ws
-            </code>
+            <code className="font-mono text-xs">ws://rover.local:8081/ws</code>
           </p>
         </div>
       </div>

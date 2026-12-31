@@ -12,6 +12,7 @@ npm run dev
 ```
 
 Für Produktion:
+
 ```bash
 npm run build
 # dist/ wird von der Bridge ausgeliefert
@@ -19,16 +20,16 @@ npm run build
 
 ## Dokumentation
 
-| Dokument | Inhalt |
-|----------|--------|
-| `USER_GUIDE.md` | Benutzeranleitung (UI bedienen) |
-| `DEVELOPER.md` | Entwickler-Guide (Build, Lint, Struktur) |
-| `TROUBLESHOOTING.md` | Fehlerbehebung |
+| Dokument             | Inhalt                                   |
+| -------------------- | ---------------------------------------- |
+| `USER_GUIDE.md`      | Benutzeranleitung (UI bedienen)          |
+| `DEVELOPER.md`       | Entwickler-Guide (Build, Lint, Struktur) |
+| `TROUBLESHOOTING.md` | Fehlerbehebung                           |
 
 ## Verwandte Dokumentation (Bridge)
 
-| Dokument | Inhalt |
-|----------|--------|
-| `apps/bridge/docs/PROTOCOL.md` | WebSocket + Serial Protokoll (SSOT) |
-| `apps/bridge/docs/WORKFLOW.md` | Build/Deploy/Run Workflow |
-| `apps/bridge/docs/SMOKE_TEST.md` | E2E Smoke-Tests |
+| Dokument                         | Inhalt                              |
+| -------------------------------- | ----------------------------------- |
+| `apps/bridge/docs/PROTOCOL.md`   | WebSocket + Serial Protokoll (SSOT) |
+| `apps/bridge/docs/WORKFLOW.md`   | Build/Deploy/Run Workflow           |
+| `apps/bridge/docs/SMOKE_TEST.md` | E2E Smoke-Tests                     |
